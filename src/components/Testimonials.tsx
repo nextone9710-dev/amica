@@ -9,6 +9,8 @@ import aliBhavanLogo from "../assets/images/partners/alii bhavan.jpeg";
 import polskiLogo from "../assets/images/partners/polski.jpeg";
 import ellalanLogo from "../assets/images/partners/ellalan.png";
 import BananaLeafLogo from "../assets/images/partners/Banana_Leaf1.png";
+import HSRlogo from "../assets/images/partners/HSR-physio.jpg";
+import Bestlogo from "../assets/images/partners/Best-foods.jpeg";
 
 const partnerLogos: Record<string, string> = {
   Ganesh: ganeshLogo,
@@ -19,6 +21,8 @@ const partnerLogos: Record<string, string> = {
   POLSKI: polskiLogo,
   "Ellalan": ellalanLogo,
   Banana: BananaLeafLogo,
+  "HSR Physio Clinic": HSRlogo,
+  "Best Foods": Bestlogo,
 };
 
 const partnerRoles: Record<string, string> = {
@@ -30,6 +34,8 @@ const partnerRoles: Record<string, string> = {
   POLSKI: "Supermarket",
   "Ellalan": "Retail",
   Banana: "Restaurant",
+  "HSR Physio Clinic": "Healthcare",
+  "Best Foods": "Grocery",
 };
 
 function QuoteOpen({ className }: { className?: string }) {

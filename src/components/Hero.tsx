@@ -29,7 +29,7 @@ export default function Hero() {
 
   return (
     <>
-    <section id="home" className="relative min-h-screen pt-16 lg:pt-20 bg-gray-900">
+    <section id="home" className="relative min-h-screen bg-gray-900">
       {/* Background */}
       <div className="absolute inset-0">
         <img src={heroBg} alt="" className="w-full h-full object-cover" />
@@ -44,7 +44,7 @@ export default function Hero() {
       </div>
 
       {/* Hero Text */}
-      <div className="relative flex flex-col items-center justify-center min-h-screen">
+      <div className="absolute inset-x-0 top-0 bottom-20 flex flex-col items-center justify-center md:top">
         <div className="text-center px-4">
           <p className="text-white/50 text-sm md:text-base tracking-[0.3em] uppercase mb-4 animate-[fadeSlideDown_0.8s_ease_forwards]" style={{ textShadow: '2px 2px 10px rgba(0,0,0,0.5)' }}>
             {companyInfo.tagline}
@@ -52,7 +52,7 @@ export default function Hero() {
           <h1 className="text-4xl md:text-6xl lg:text-[7rem] font-black text-white leading-[1.1] tracking-tight animate-[fadeSlideUp_0.8s_ease_0.2s_both]" style={{ textShadow: '2px 2px 10px rgba(0,0,0,0.5)' }}>
             YOU'D LOVE TO
             <br />
-            <span className="text-primary">WEAR IT.</span>
+            <span className="text-primary">TO WEAR.</span>
           </h1>
           <p className="text-white/40 text-lg md:text-2xl mt-4 animate-[fadeSlideUp_0.8s_ease_0.4s_both]" style={{ textShadow: '2px 2px 10px rgba(0,0,0,0.5)' }}>
             And it's a uniform.
@@ -62,7 +62,7 @@ export default function Hero() {
             to="/products"
             className="inline-block mt-6 bg-primary hover:bg-primary-dark text-white text-lg px-8 py-4 rounded-lg font-bold shadow-lg shadow-primary/30 transition-transform duration-200 hover:scale-105 animate-[fadeSlideUp_0.8s_ease_0.6s_both]"
           >
-            EXPLORE COLLECTION
+            Explore the collection
           </Link>
         </div>
 
